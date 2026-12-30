@@ -1,0 +1,18 @@
+{
+  "name": "Cadence — Skincare Routine & Compatibility",
+  "short_name": "Cadence",
+  "description": "Track your daily & weekly AM/PM skincare routine, scan products with photos, and check ingredient compatibility.",
+  "start_url": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#FAF8F5",
+  "theme_color": "#FAF8F5",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
