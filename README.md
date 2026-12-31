@@ -1,6 +1,10 @@
 # Cadence — Skincare Routine & Product Compatibility PWA
 
-A mobile-first **React Web (PWA)** built for iPhone to track your overall AM/PM skincare routine (daily & weekly), scan products with your phone camera, check multi-ingredient compatibility, and sync to your own Google Drive—at **\$0/month**.
+[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2Fhyunjjoe%2Fcadence-skincare&project-name=cadence-skincare&repository-name=cadence-skincare)
+
+A mobile-first **React Web (PWA)** built for iPhone & Android to track your overall AM/PM skincare routine (daily, weekly & monthly), scan products with your phone camera, check multi-ingredient compatibility, and sync to your own Google Drive & Google Calendar—at **\$0/month**.
+
+> **100% Private by Design:** There is no shared database. Your shelf, product photos, schedule, and skin logs live in your own device's browser storage (`IndexedDB`), with optional backup to your own Google Drive and separate Google Calendar.
 
 ## Features
 - **Today View (AM / PM):** Ordered skincare steps, nightly focus badge (e.g. *Tretinoin Night*, *Exfoliation Night*, *Barrier Recovery*), Moisturizer Sandwich buffering guide, daily skin check-in, and one-tap **Skip Actives** recovery override when skin feels irritated.
